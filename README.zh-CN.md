@@ -167,6 +167,7 @@ flowchart TD
 - [VinePPO](https://arxiv.org/abs/2410.01679)（2024）— 用蒙特卡洛价值估计替代价值网络，减方差省资源。
 - [DAPO](https://arxiv.org/abs/2503.14476)（ByteDance, 2025）— 解码 entropy collapse / 动态采样，生产级 GRPO 改进。
 - [Understanding R1-Zero-Like Training (Dr. GRPO)](https://arxiv.org/abs/2503.20783)（2025）— 指出 GRPO 损失中的长度偏置并修正。
+- [Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)（2026）— 可直接替换 GRPO/RLOO 的 advantage，把训练目标从奖励均值换成奖励分布的上尾（pass@k / best-of-N）；无需 critic、不引入新超参，[代码](https://github.com/Zanette-Labs/TailRL)基于 verl。熟悉 GRPO 之后、更在意 best-of-N 而非单次采样准确率时再读。
 - [Search-R1](https://arxiv.org/abs/2503.09516)（2025）— RL 训练 LLM 调用搜索引擎，Stage 5（agentic）的敲门砖。
 - [OpenAI o1 博客](https://openai.com/index/learning-to-reason-with-llms/) — 没有论文，但范式从这里开始。
 - [A Survey of RL for Large Reasoning Models](https://arxiv.org/abs/2509.08827)（清华, 2025）— 本阶段系统化时的综述总图，[配套仓库](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs)持续更新。
