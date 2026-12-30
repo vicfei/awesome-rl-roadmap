@@ -168,6 +168,7 @@ flowchart TD
 - [VinePPO](https://arxiv.org/abs/2410.01679) (2024) — Monte-Carlo value estimates replacing value networks: less variance, fewer resources.
 - [DAPO](https://arxiv.org/abs/2503.14476) (ByteDance, 2025) — production-grade GRPO improvements for entropy collapse and dynamic sampling.
 - [Understanding R1-Zero-Like Training (Dr. GRPO)](https://arxiv.org/abs/2503.20783) (2025) — identifies and fixes length bias in the GRPO loss.
+- [Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987) (2026) — a drop-in replacement for the GRPO/RLOO advantage that trains for the upper tail of the reward distribution (pass@k / best-of-N) instead of the mean; critic-free, no new hyperparameters, [code](https://github.com/Zanette-Labs/TailRL) built on verl. Read it once GRPO is familiar and you care about best-of-N rather than single-sample accuracy.
 - [Search-R1](https://arxiv.org/abs/2503.09516) (2025) — RL training an LLM to call a search engine; your stepping stone into Stage 5 (agentic RL).
 - [OpenAI o1 blog post](https://openai.com/index/learning-to-reason-with-llms/) — no paper, but the paradigm starts here.
 - [A Survey of RL for Large Reasoning Models](https://arxiv.org/abs/2509.08827) (Tsinghua, 2025) — the systematic overview when you want the full map; [companion repo](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) keeps updating.
